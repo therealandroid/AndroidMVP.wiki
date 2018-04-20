@@ -1,8 +1,6 @@
 ## Welcome to the AndroidPlayground wiki!
 
-## Project X
-
-### Use Cases
+## Project X Use Cases
 
 ### List Posts
 
