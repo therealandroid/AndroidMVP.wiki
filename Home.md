@@ -4,6 +4,8 @@
 
 ### Use Cases
 
+### List Posts
+
 ID: 001
 
 Title: List 100 posts
